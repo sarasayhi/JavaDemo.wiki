@@ -1,1 +1,1 @@
-d
+BeanUtilsBean.getInstance().copyProperties(dest, orig);
