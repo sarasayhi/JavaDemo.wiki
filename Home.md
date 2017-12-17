@@ -15,3 +15,5 @@ http://www.jianshu.com/p/7903b6ebe47f
 读写二进制流工具类
 java相对路径
 http://www.jianshu.com/p/7903b6ebe47f
+
+request.getSession().getServletContext().getRealPath("d"),request.getContextPath()+File.separator+"d");
