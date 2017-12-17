@@ -57,3 +57,24 @@ public class FileUpload {
     }
 
 }
+
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import javax.servlet.http.HttpServletRequest;
+
+@Controller
+public class UploadController {
+
+    @RequestMapping ( "/" )
+    public String sayHello() {
+        return "hello";
+    }
+
+    @RequestMapping ( "upload" )
+    public String upload(HttpServletRequest request) throws Exception {
+        String path = FileUpload.upload(request);
+        return "hello";
+    }
+}
