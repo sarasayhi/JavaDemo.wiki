@@ -7,3 +7,4 @@
 3.生成文档列表
 4.在线浏览
 5.搜索
+https://wiki.hikvision.com.cn/pages/viewpage.action?pageId=46808018
